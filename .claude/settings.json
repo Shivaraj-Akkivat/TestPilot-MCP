@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "testpilot": {
+      "command": "node",
+      "args": ["dist/server.js"],
+      "cwd": "C:\\Users\\akkis\\OneDrive\\Desktop\\TestPilot-MCP",
+      "transport": "stdio",
+      "env": {}
+    }
+  }
+}

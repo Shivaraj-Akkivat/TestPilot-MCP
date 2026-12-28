@@ -1,0 +1,14 @@
+{
+  "testRunId": "TR-2024-1228-001",
+  "timestamp": "2024-12-28T10:30:00Z",
+  "totalTests": 3,
+  "passed": 2,
+  "failed": 1,
+  "skipped": 0,
+  "duration": 2500,
+  "details": {
+    "test_login.test.ts": "passed",
+    "test_dashboard.test.js": "passed",
+    "test_payment.test.ts": "failed"
+  }
+}

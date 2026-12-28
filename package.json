@@ -1,0 +1,33 @@
+{
+  "name": "testpilot-mcp",
+  "version": "1.0.0",
+  "description": "AI-Powered Playwright Automation & MCP Server Evaluation Platform",
+  "main": "dist/server.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "build:eval": "tsc -p tsconfig.evaluation.json",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js",
+    "evaluate": "npm run build:eval && node dist-eval/run-evaluation.js",
+    "analyze": "node dist-eval/analyze-results.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "playwright",
+    "automation",
+    "testing",
+    "evaluation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@playwright/test": "^1.40.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^24.0.0"
+  }
+}
